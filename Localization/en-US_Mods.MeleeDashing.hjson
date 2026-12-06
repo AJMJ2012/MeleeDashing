@@ -1,0 +1,98 @@
+Configs: {
+	ServerConfig: {
+		DisplayName: Server Config
+
+		Headers: {
+			MainSettings: Main Settings
+			ExtraSettings: Extra Settings
+			OverpoweredSettings: Overpowered Settings
+		}
+
+		Dash: {
+			Label: Enable Dashing for Melee Weapons
+			Tooltip: Thrust forward when using melee weapons
+		}
+
+		Knockback: {
+			Label: Enable Self Knockback
+			Tooltip: Thrust away from enemies when striking with physical melee attacks
+		}
+
+		DashTools: {
+			Label: Enable Dashing for Tools
+			Tooltip: Also enable for tools
+		}
+
+		ImmunityFrames: {
+			Label: Immunity Frames
+			Tooltip:
+				'''
+				Give immunity frames from struck enemies when striking with physical melee attacks
+				This shouldn't be disabled when Invasive Air Combat is enabled
+				'''
+		}
+
+		InvasiveAirCombat: {
+			Label: Invasive Air Combat
+			Tooltip:
+				'''
+				Thrust towards flying enemies when you are off the ground when striking with physical melee attacks
+				Immunity Frames should be enabled when this is enabled
+				'''
+		}
+
+		BounceStyle: {
+			Label: Bounce Style
+			Tooltip: Determines the horizontal movement style when striking with physical melee attacks from above
+		}
+
+		AirBounceStyle: {
+			Label: Air Bounce Style
+			Tooltip: Determines the horizontal movement style when striking with physical melee attacks from above during aeral combat
+		}
+
+		StrongerDash: {
+			Label: Stronger Dash
+			Tooltip: Warning: This will give melee players a more unfair speed boost when swinging
+		}
+
+		StrongerKnockback: {
+			Label: Stronger Knockback
+			Tooltip: Warning: This can cause timing issues with combining moving forward or bouncing, knockback, and auto swing
+		}
+	}
+
+	BounceStyle: {
+		Tooltip: ""
+
+		Evasive: {
+			Label: Evasive
+			Tooltip: Bounces you away from the enemy
+		}
+
+		Invasive: {
+			Label: Invasive
+			Tooltip: Bounces you toward the enemy
+		}
+
+		EvasiveAim: {
+			Label: Evasive Aim
+			Tooltip: Bounces you away from the enemy and respects your aim
+		}
+
+		InvasiveAim: {
+			Label: Invasive Aim
+			Tooltip: Bounces you toward the enemy and respects your aim
+		}
+
+		FreeMovement: {
+			Label: Free Movement
+			Tooltip: Free movement while bouncing
+		}
+
+		HitStop: {
+			Label: Hit Stop
+			Tooltip: Stops movement while bouncing
+		}
+	}
+}

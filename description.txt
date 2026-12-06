@@ -1,0 +1,11 @@
+Gives you some extra abilities when swinging a melee weapon.
+
+These are:
+* Dash in the direction of your swing
+* Self knockback when hitting an enemy and inverse when hitting a flying enemy
+* Attack bouncing on enemies Hollow Knight style
+* Self immunity frames that are network safe
+
+All features can be toggled.
+Attack bouncing can be configured.
+Most features scale with weapon speed. 

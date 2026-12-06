@@ -1,0 +1,6 @@
+author = Dark-Assassin
+version = 0.1
+displayName = Melee Dashing
+modReferences = DALib@1.4.4
+weakReferences = TerrariaOverhaul@5.0.0.38
+buildIgnore = lib/*, .vs/*, .vscode/*, bin/*, obj/*

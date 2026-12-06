@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\tModLoader.targets" />
+	<PropertyGroup>
+		<AssemblyName>MeleeDashing</AssemblyName>
+	</PropertyGroup>
+	<ItemGroup>
+		<Reference Include="DALib">
+			<HintPath>..\DALib\bin\Debug\net8.0\DALib.dll</HintPath>
+		</Reference>
+		<Reference Include="TerrariaOverhaul">
+			<HintPath>Lib\TerrariaOverhaul_v5.0.0.38.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+</Project>
